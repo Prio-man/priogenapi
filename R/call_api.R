@@ -29,7 +29,7 @@ call_api <- function(key, endpoint, order=NULL, sample=NULL, reaction=NULL, loca
   if (local_test) {
     url <- paste0("http://127.0.0.1:8000/labdb/api/", endpoint)
   } else{
-    url <- paste0("https://priogen.xyz/labdb/api/", endpoint)
+    url <- paste0("https://db.priogen.bio/labdb/api/", endpoint)
   }
 
   all_results <- list()
