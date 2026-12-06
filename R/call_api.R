@@ -53,7 +53,7 @@ call_api <- function(key, endpoint, order=NULL, sample=NULL, reaction=NULL, loca
     }
 
     if (is.null(data$`next`) || data$`next` == "") break
-    url <- data$`next`
+    url <- sub("^http://", "https://", data$`next`)
   }
 
   return(bind_rows(all_results))
